@@ -1,0 +1,34 @@
+[project]
+name = "fakturama-image-to-cash"
+version = "0.1.0"
+description = "Order-first Image-to-Fakturama automation (UIA/AX + OCR/LLM)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.0",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+macos = [
+  "pyobjc-framework-Cocoa>=10.0",
+  "pyobjc-framework-Quartz>=10.0",
+  "pyobjc-framework-ApplicationServices>=10.0",
+  "pyobjc-framework-Vision>=10.0",
+]
+windows = ["pywinauto>=0.6.8"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+fakturama-itc = "fakturama_itc.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

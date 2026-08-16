@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Fakturama runtime workspace (this folder is also the app working directory)
+Database/
+Log/
+Backup/
+Templates/
+fakturamaviews.properties
+logback.xml
+logback.xml.template
+
+.tmp-fakturama-i18n/
+screenshots/*.png
+!screenshots/.gitkeep
+samples/*.preprocessed.png
+audit/*.json
+!audit/.gitkeep
+.env

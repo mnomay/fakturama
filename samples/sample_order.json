@@ -1,0 +1,54 @@
+{
+  "order_date": "2026-03-12",
+  "external_reference": "PO-2026-0847",
+  "debtor": {
+    "company": "Nordlicht GmbH",
+    "first_name": "Anna",
+    "last_name": "Becker",
+    "alias": "Nordlicht",
+    "billing": {
+      "street": "Musterstra\u00dfe 12",
+      "zip": "10115",
+      "city": "Berlin",
+      "country": "Germany",
+      "email": "anna.becker@nordlicht.example",
+      "telephone": "+49 30 1234567",
+      "district": "",
+      "address_spec": "",
+      "additional_name": ""
+    },
+    "delivery": null,
+    "payment_method": "Bank Transfer",
+    "email": "anna.becker@nordlicht.example",
+    "telephone": "+49 30 1234567"
+  },
+  "items": [
+    {
+      "sku": "LED-PANEL-60",
+      "description": "LED Panel 60x60 40W",
+      "quantity": "4.00",
+      "unit_net": "29.90",
+      "vat_pct": "19",
+      "discount_pct": "0",
+      "source_total": "119.60"
+    },
+    {
+      "sku": "CABLE-3M",
+      "description": "Power Cable 3m",
+      "quantity": "4.00",
+      "unit_net": "4.50",
+      "vat_pct": "19",
+      "discount_pct": "10",
+      "source_total": "16.20"
+    }
+  ],
+  "payment_method": "Bank Transfer",
+  "paid_status": "PAID",
+  "payment_date": "2026-03-20",
+  "shipping_name": "Free of shipping costs",
+  "shipping_amount": "0.00",
+  "order_discount_pct": "0",
+  "source_total_net": "135.80",
+  "source_vat": "25.80",
+  "source_total": "161.60"
+}
